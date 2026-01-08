@@ -1,0 +1,13 @@
+
+section{
+    background: url("https://cdn.pixabay.com/photo/2020/05/21/15/50/rose-5201410_960_720.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    text-align: center;
+    font-size: 50px;
+    color: whitesmoke;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

@@ -1,0 +1,9 @@
+ dialog::backdrop {
+            background: rgba(13, 165, 170, 0.5);
+        }
+
+        dialog {
+            border: none;
+            padding: 20px;
+            background: rgb(209, 40, 138);
+        }

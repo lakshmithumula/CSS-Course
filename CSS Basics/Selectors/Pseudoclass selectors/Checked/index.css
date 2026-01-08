@@ -1,0 +1,7 @@
+input:checked {
+            outline: 5px solid blue;
+        }
+
+input{
+    background-color: black;
+}

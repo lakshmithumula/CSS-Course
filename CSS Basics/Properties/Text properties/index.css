@@ -1,0 +1,15 @@
+h1{
+    color: blueviolet;
+    text-align: center;
+
+    text-shadow: 7px 7px 7px goldenrod;
+    text-indent: 100px;
+    
+
+}
+
+p{
+    text-align: justify;
+    letter-spacing: 1px;
+    word-spacing: 1px;
+}

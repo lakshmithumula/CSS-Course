@@ -1,0 +1,9 @@
+p::first-line {
+            font-weight: bold;
+            color: green;
+            font-size: 5.6rem;
+        }
+        p{
+            font-size: 4.5rem;
+            color: darkmagenta;
+        }

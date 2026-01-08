@@ -1,0 +1,30 @@
+.video-text {
+  position: relative;
+  font-size: 96px;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 1;
+  width: fit-content;
+
+  /* Text becomes the mask */
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background: none;
+}
+
+.video-text video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+
+  /* MAGIC PART */
+  -webkit-mask-clip: text;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: cover;
+
+  mask-clip: text;
+}

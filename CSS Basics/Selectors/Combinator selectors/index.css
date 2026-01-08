@@ -1,0 +1,15 @@
+div p{
+    color:orangered;
+}
+
+div>p{
+    background-color: black;
+}
+
+div+p{
+    color: paleturquoise;
+}
+
+div~p{
+    text-align: center;
+}

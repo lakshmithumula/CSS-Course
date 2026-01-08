@@ -1,0 +1,22 @@
+p:first-child{
+    color: rgb(58, 166, 185);
+    background-color: green;
+}
+
+p:last-child{
+    color: rgb(194, 19, 86);
+}
+
+p:first-of-type{
+    background-color: green;
+}
+
+p:last-of-type{
+    background-color: red;
+    color: black;
+}
+
+p:nth-child(2){
+    color: yellow;
+    background-color: green;
+}

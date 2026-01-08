@@ -1,0 +1,8 @@
+li::marker {
+            color: red;
+        
+        }
+        li{
+            font-size: 3.5em;
+            color: green;
+        }
